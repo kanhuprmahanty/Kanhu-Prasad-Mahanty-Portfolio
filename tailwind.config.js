@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html','./src/**/*.{js,jsx}'], theme: { extend: { fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] }, animation: { 'float-slow':'float 7s ease-in-out infinite','pulse-soft':'pulseSoft 3s ease-in-out infinite','spin-slow':'spin 14s linear infinite' }, keyframes: { float:{'0%,100%':{transform:'translateY(0)'},'50%':{transform:'translateY(-14px)'}}, pulseSoft:{'0%,100%':{opacity:.45,transform:'scale(1)'},'50%':{opacity:.8,transform:'scale(1.08)'}} } } }, plugins: [] };

@@ -1,0 +1,313 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* ================================= */
+/* DARK THEME                        */
+/* ================================= */
+
+:root {
+    color-scheme: dark;
+
+    --bg: #09090b;
+    --text: #f4f4f5;
+    --muted: #a1a1aa;
+
+    --surface: rgba(24, 24, 27, 0.62);
+
+    --border: rgba(255, 255, 255, 0.08);
+
+    --hover: rgba(255, 255, 255, 0.05);
+
+    --accent: #a78bfa;
+
+    --button-bg: #ffffff;
+    --button-text: #09090b;
+}
+
+
+/* ================================= */
+/* LIGHT THEME                       */
+/* ================================= */
+
+[data-theme="light"] {
+    color-scheme: light;
+
+    --bg: #f8fafc;
+    --text: #18181b;
+    --muted: #71717a;
+
+    --surface: rgba(255, 255, 255, 0.75);
+
+    --border: rgba(24, 24, 27, 0.10);
+
+    --hover: rgba(24, 24, 27, 0.05);
+
+    --accent: #7c3aed;
+
+    --button-bg: #18181b;
+    --button-text: #ffffff;
+}
+
+
+/* ================================= */
+/* GLOBAL                            */
+/* ================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+
+    background: var(--bg);
+    color: var(--text);
+
+    font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+    transition:
+        background-color 0.35s ease,
+        color 0.35s ease;
+}
+
+
+/* ================================= */
+/* BOX SIZING                        */
+/* ================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* ================================= */
+/* SELECTION                         */
+/* ================================= */
+
+::selection {
+    background: var(--accent);
+    color: var(--button-text);
+}
+
+
+/* ================================= */
+/* SCROLLBAR                         */
+/* ================================= */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3f3f46;
+    border-radius: 999px;
+}
+
+[data-theme="light"]::-webkit-scrollbar-thumb {
+    background: #a1a1aa;
+}
+
+
+/* ================================= */
+/* FORM ELEMENTS                     */
+/* ================================= */
+
+button,
+a,
+input,
+textarea {
+    font: inherit;
+}
+
+
+/* ================================= */
+/* GRID BACKGROUND                   */
+/* ================================= */
+
+.grid-bg {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px,
+            transparent 1px),
+        linear-gradient(90deg,
+            rgba(255, 255, 255, 0.035) 1px,
+            transparent 1px);
+
+    background-size: 42px 42px;
+}
+
+
+/* ================================= */
+/* NOISE                             */
+/* ================================= */
+
+.noise {
+    background-image:
+        radial-gradient(rgba(255, 255, 255, 0.07) 1px,
+            transparent 1px);
+
+    background-size: 18px 18px;
+}
+
+
+/* ================================= */
+/* GLASS                             */
+/* ================================= */
+
+.glass {
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+    transition:
+        background-color 0.35s ease,
+        border-color 0.35s ease;
+}
+
+
+/* ================================= */
+/* LIGHT GLASS                       */
+/* ================================= */
+
+[data-theme="light"] .glass {
+    box-shadow:
+        0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+
+/* ================================= */
+/* REVEAL ANIMATION                  */
+/* ================================= */
+
+.reveal {
+    opacity: 0;
+
+    transform: translateY(22px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+
+    transform: none;
+}
+
+
+/* ================================= */
+/* CUSTOM CURSOR                     */
+/* ================================= */
+
+.cursor-dot,
+.cursor-ring {
+    pointer-events: none;
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+
+    z-index: 9999;
+
+    border-radius: 999px;
+
+    transform: translate(-50%, -50%);
+
+    opacity: 0;
+
+    transition:
+        opacity 0.2s,
+        width 0.2s,
+        height 0.2s,
+        background 0.2s,
+        border-color 0.2s;
+}
+
+.cursor-dot {
+    width: 7px;
+    height: 7px;
+
+    background: var(--text);
+}
+
+.cursor-ring {
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.cursor-ring.active {
+    width: 58px;
+    height: 58px;
+
+    background: rgba(167, 139, 250, 0.12);
+
+    border-color: rgba(167, 139, 250, 0.8);
+}
+
+
+/* ================================= */
+/* DESKTOP CURSOR                   */
+/* ================================= */
+
+@media (pointer: fine) {
+
+    .cursor-dot,
+    .cursor-ring {
+        opacity: 1;
+    }
+
+    body {
+        cursor: none;
+    }
+
+    a,
+    button {
+        cursor: none;
+    }
+}
+
+
+/* ================================= */
+/* REDUCED MOTION                    */
+/* ================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
