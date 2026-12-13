@@ -1,28 +1,23 @@
-# Kanhu Prasad Mahanty — Portfolio
+# Kanhu Prasad Mahanty | Full Stack Java Developer
 
-A responsive, animated developer portfolio built with React, JavaScript, Tailwind CSS and Vite. The portfolio content is based on the uploaded JobX project and the supplied developer profile information.
+Professional developer portfolio showcasing technical expertise, software engineering projects, and experience in building responsive web applications and scalable backend solutions.
 
-## Stack
-- React.js
-- JavaScript (no TypeScript)
-- Tailwind CSS
-- Vite
-- Lucide React
+### Technical Skills
+- **Programming:** Java, JavaScript, SQL
+- **Frontend:** React.js, HTML5, CSS3, Tailwind CSS
+- **Backend:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs
+- **Database:** MySQL, Redis
+- **Tools & Technologies:** Git, GitHub, Maven, Postman, Vite
 
-## Run
-```bash
-npm install
-npm run dev
-```
+### Portfolio Highlights
+- Modern, responsive, and user-friendly interface
+- Professional introduction and technical skills showcase
+- Software development projects and technical implementations
+- Interactive animations and smooth navigation
+- Professional contact information and social links
 
-## Production build
-```bash
-npm run build
-npm run preview
-```
+### Technology Stack
+React.js | JavaScript | Tailwind CSS | Vite | Lucide React
 
-## Customize
-Update `src/data/portfolio.js` for personal links/contact information, `src/data/projects.js` for project details and `src/data/skills.js` for skills/services.
-
-No backend or environment variables are required. The contact form opens the user's email client instead of pretending to send data to a server.
-# Kanhu-Prasad-Mahanty-Portfolio
+**Developer:** Kanhu Prasad Mahanty  
+**Specialization:** Full Stack Java Development
