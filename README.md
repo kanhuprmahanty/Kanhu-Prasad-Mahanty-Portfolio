@@ -25,4 +25,4 @@ npm run preview
 Update `src/data/portfolio.js` for personal links/contact information, `src/data/projects.js` for project details and `src/data/skills.js` for skills/services.
 
 No backend or environment variables are required. The contact form opens the user's email client instead of pretending to send data to a server.
-# Kanhu-Prasad-Manahty-Portfolio
+# Kanhu-Prasad-Mahanty-Portfolio
