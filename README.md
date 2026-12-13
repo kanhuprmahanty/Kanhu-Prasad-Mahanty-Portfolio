@@ -1,6 +1,9 @@
 # Kanhu Prasad Mahanty | Full Stack Java Developer
 
-Professional developer portfolio showcasing technical expertise, software engineering projects, and experience in building responsive web applications and scalable backend solutions.
+Professional developer portfolio showcasing technical expertise, software engineering projects, and skills in building responsive web applications and scalable backend solutions.
+
+### Live Portfolio
+🌐 https://kanhu-prasad-mahanty-portfolio.vercel.app/
 
 ### Technical Skills
 - **Programming:** Java, JavaScript, SQL
@@ -19,5 +22,8 @@ Professional developer portfolio showcasing technical expertise, software engine
 ### Technology Stack
 React.js | JavaScript | Tailwind CSS | Vite | Lucide React
 
+---
+
 **Developer:** Kanhu Prasad Mahanty  
-**Specialization:** Full Stack Java Development
+**Specialization:** Full Stack Java Development  
+**Portfolio:** https://kanhu-prasad-mahanty-portfolio.vercel.app/
